@@ -33,11 +33,11 @@ public class CertificatEnergetic {
                            LocalDate dataEmissio,
                            LocalDate dataCaducitat) {
 
-    this.numeroRegistre = numeroRegistre;
-    this.qualificacio = qualificacio;
-    this.consum = consum;
-    this.emissions = emissions;
-    this.dataEmissio = dataEmissio;
-    this.dataCaducitat = dataCaducitat;
-}
+        this.numeroRegistre = numeroRegistre;
+        this.qualificacio = qualificacio;
+        this.consum = consum;
+        this.emissions = emissions;
+        this.dataEmissio = dataEmissio;
+        this.dataCaducitat = dataCaducitat;
+    }
 }
