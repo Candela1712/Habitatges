@@ -1,5 +1,4 @@
 package cat.dam.habitatges.model;
-
 import jakarta.persistence.*;
 import java.time.LocalDate;
 
@@ -11,15 +10,12 @@ public class CertificatEnergetic {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "numero_registre",
-            nullable = false, unique = true)
+    @Column(name = "numero_registre", nullable = false, unique = true)
     private String numeroRegistre;
 
     @Column(nullable = false, length = 1)
     private String qualificacio;
-
     private double consum;
-
     private double emissions;
 
     @Column(name = "data_emissio", nullable = false)
